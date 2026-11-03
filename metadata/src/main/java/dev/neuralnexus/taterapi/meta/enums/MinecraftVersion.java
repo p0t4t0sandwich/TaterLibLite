@@ -121,7 +121,14 @@ public enum MinecraftVersion {
     V21_11(MinecraftVersions.V21_11),
     V26_1(MinecraftVersions.V26_1),
     V26_1_1(MinecraftVersions.V26_1_1),
-    V26_1_2(MinecraftVersions.V26_1_2);
+    V26_1_2(MinecraftVersions.V26_1_2),
+    V26_2(MinecraftVersions.V26_2),
+    V26_3(MinecraftVersions.V26_3),
+    V26_4(MinecraftVersions.V26_4),
+    V27_1(MinecraftVersions.V27_1),
+    V27_2(MinecraftVersions.V27_2),
+    V27_3(MinecraftVersions.V27_3),
+    V27_4(MinecraftVersions.V27_4);
 
     private final dev.neuralnexus.taterapi.meta.MinecraftVersion ref;
 
