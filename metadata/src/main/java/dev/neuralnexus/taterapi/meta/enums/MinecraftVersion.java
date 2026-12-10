@@ -125,6 +125,7 @@ public enum MinecraftVersion {
     V26_2(MinecraftVersions.V26_2),
     V26_3(MinecraftVersions.V26_3),
     V26_4(MinecraftVersions.V26_4),
+    V26_4_1(MinecraftVersions.V26_4_1),
     V27_1(MinecraftVersions.V27_1),
     V27_2(MinecraftVersions.V27_2),
     V27_3(MinecraftVersions.V27_3),

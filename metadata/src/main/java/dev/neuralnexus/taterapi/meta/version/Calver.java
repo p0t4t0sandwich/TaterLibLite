@@ -72,10 +72,20 @@ public interface Calver {
     MinecraftVersion V26_4_SN_5 = MinecraftVersionImpl.of("26.4-snapshot-5");
     MinecraftVersion V26_4_SN_6 = MinecraftVersionImpl.of("26.4-snapshot-6");
     MinecraftVersion V26_4_SN_7 = MinecraftVersionImpl.of("26.4-snapshot-7");
-    // TODO: More snapshots
+    MinecraftVersion V26_4_SN_8 = MinecraftVersionImpl.of("26.4-snapshot-8");
+    MinecraftVersion V26_4_SN_9 = MinecraftVersionImpl.of("26.4-snapshot-9");
+    MinecraftVersion V26_4_SN_10 = MinecraftVersionImpl.of("26.4-snapshot-10");
+    MinecraftVersion V26_4_PRE_1 = MinecraftVersionImpl.of("26.4-pre-1");
+    MinecraftVersion V26_4_PRE_2 = MinecraftVersionImpl.of("26.4-pre-2");
+    MinecraftVersion V26_4_PRE_3 = MinecraftVersionImpl.of("26.4-pre-3");
+    MinecraftVersion V26_4_RC_1 = MinecraftVersionImpl.of("26.4-rc-1");
+    MinecraftVersion V26_4_RC_2 = MinecraftVersionImpl.of("26.4-rc-2");
     MinecraftVersion V26_4 = MinecraftVersionImpl.of("26.4");
+    MinecraftVersion V26_4_1_RC_1 = MinecraftVersionImpl.of("26.4.1-rc-1");
     // TODO: More snapshots
-    MinecraftVersion V26_1 = MinecraftVersionImpl.of("27.1");
+    MinecraftVersion V26_4_1 = MinecraftVersionImpl.of("26.4.1");
+    // TODO: More snapshots
+    MinecraftVersion V27_1 = MinecraftVersionImpl.of("27.1");
     MinecraftVersion V27_2 = MinecraftVersionImpl.of("27.2");
     MinecraftVersion V27_3 = MinecraftVersionImpl.of("27.3");
     MinecraftVersion V27_4 = MinecraftVersionImpl.of("27.4");
